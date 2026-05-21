@@ -1,0 +1,12 @@
+{
+  "name": "@obras/auth",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.15.1",
+    "zustand": "^4.5.0"
+  }
+}
